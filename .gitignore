@@ -32,6 +32,17 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local.example
+
+# screens / design assets
+raw_screens/
+test.html
+*.html
+
+# project docs (generated)
+TEST_CASES.md
+project-structure.md
+CLAUDE.md
 
 # vercel
 .vercel
